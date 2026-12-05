@@ -1,0 +1,3 @@
+export const MAX_PDF_BYTES = 100_000_000;
+export const PDF_IMPORT_CHUNK_BYTES = 4 * 1024 * 1024;
+export const MAX_GEMINI_PDF_BYTES = 45_000_000;
